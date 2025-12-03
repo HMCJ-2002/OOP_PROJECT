@@ -1,0 +1,8 @@
+sarath,43,12345
+perera,34,54321
+bandara,35,123456
+herath,54,654321
+kamal,38,01234
+fathima,60,41230
+
+demo,34,12345678
